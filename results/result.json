@@ -1,0 +1,17 @@
+{
+ "name": "ssl_memdpc",
+ "group": "SSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe below random-init error",
+ "metric": "clip-probe test MSE (speed, yaw rate; std units)",
+ "value": 0.6426,
+ "chance": 0.9929,
+ "first10_loss": 3.09901,
+ "last10_loss": 0.94059,
+ "gpu_h": 0.01,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-21 15:42",
+ "notes": "MemDPC (Han et al. 2020): per-frame CNN, 4 blocks of 2 frames, ConvGRU over blocks 1-3, future block prediction as a softmax-addressed memory (64 slots), dense InfoNCE (tau 0.1) against the actual block 4 features; pre-training 4000 steps x 32 clips; probe 1333 train / 640 test clips; seed 777"
+}
